@@ -1,4 +1,3 @@
-/* Sabse pehle default margin/padding hatate hain */
 * {
     margin: 0;
     padding: 0;
@@ -6,29 +5,24 @@
     font-family: 'Poppins', sans-serif;
 }
 
-/* Poori screen ko center karne ke liye */
 body {
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: #0f0c29; /* Fallback color */
+    background: #0f0c29; 
     background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
 }
 
-/* Glass Card Logic starts here */
 .login-card {
     width: 350px;
     padding: 40px;
     
-    /* 1. Translucency (Aar-paar dikhne wala effect) */
     background: rgba(255, 255, 255, 0.1); 
     
-    /* 2. BLUR EFFECT (Ye line sabse main hai) */
     backdrop-filter: blur(20px); 
-    -webkit-backdrop-filter: blur(10px); /* Safari browser ke liye */
+    -webkit-backdrop-filter: blur(10px); 
 
-    /* 3. Border aur Shadow se 3D look dena */
     border: 1px solid rgba(255, 255, 255, 0.2);
     box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
     
@@ -37,7 +31,6 @@ body {
     text-align: center;
 }
 
-/* Input Fields Styling */
 .input-group {
     margin-bottom: 20px;
     text-align: left;
@@ -52,14 +45,13 @@ body {
 .input-group input {
     width: 100%;
     padding: 10px;
-    background: transparent; /* Input ke piche ka color transparent */
+    background: transparent;
     border: none;
-    border-bottom: 1px solid white; /* Sirf niche line dikhegi */
+    border-bottom: 1px solid white; 
     color: white;
     outline: none;
 }
 
-/* Button Styling */
 button {
     width: 100%;
     padding: 10px;
